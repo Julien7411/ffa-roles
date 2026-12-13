@@ -1,0 +1,9 @@
+name: FFARoles
+version: 1.0.0
+main: fr.julien.ffaroles.FFARoles
+api-version: '1.21'
+description: Plugin FFA avec selection de roles et capacites
+commands:
+  role:
+    description: Ouvre le menu de selection des roles FFA
+    usage: /role

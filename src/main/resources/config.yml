@@ -1,0 +1,5 @@
+messages:
+  prefix: "&8[&6FFA&8] &r"
+  role-selected: "&aTu as choisi le role &e%role% &a!"
+  cooldown: "&cCapacite en recharge (%time%s) !"
+  ability-used: "&bCapacite activee !"
