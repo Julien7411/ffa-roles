@@ -1,0 +1,171 @@
+# ============================================================
+#  roles.yml - 20 rôles pour le serveur FFA
+#  Chaque rôle = un kit + 2 compétences (objets de la barre d'inventaire, clic droit)
+#  Pour créer un nouveau rôle : copie un bloc, change l'id et les valeurs.
+#  Types de compétences : DASH, PROJECTILE, AOE_BLAST, HEAL, SHIELD,
+#  INVISIBILITY, TELEPORT, BUFF, LEAP, TRAP, PULL, LIGHTNING, FIRE_WAVE,
+#  FREEZE, CLONE, POISON_CLOUD, SLOW_FIELD, LIFESTEAL, PUSH, SUMMON,
+#  COUNTER, MULTISHOT, FLIGHT_BURST, RANDOM_EFFECT
+# ============================================================
+
+roles:
+
+  shinobi:
+    nom: "Shinobi"
+    inspiration: "Naruto"
+    vie: 20
+    kit: [STONE_SWORD, "ARROW:16", BOW]
+    competence_1: {type: DASH, nom: "Pas de l'ombre", degats: 4, cooldown: 6}
+    competence_2: {type: CLONE, nom: "Multi-clones", duree: 5, nombre: 3, cooldown: 25}
+
+  saiyan:
+    nom: "Saiyan"
+    inspiration: "Dragon Ball"
+    vie: 24
+    kit: [IRON_SWORD]
+    competence_1: {type: PROJECTILE, nom: "Onde d'énergie", degats: 8, cooldown: 8}
+    competence_2: {type: BUFF, nom: "Mode Super", effets: ["STRENGTH:1", "SPEED:1"], duree: 10, cooldown: 40}
+
+  pirate_elastique:
+    nom: "Pirate Élastique"
+    inspiration: "One Piece"
+    vie: 22
+    kit: [IRON_SWORD, FISHING_ROD]
+    competence_1: {type: PULL, nom: "Poing-pistolet", portee: 12, cooldown: 7}
+    competence_2: {type: LEAP, nom: "Rebond gomme", hauteur: 1.4, cooldown: 10}
+
+  super_soldat:
+    nom: "Super Soldat"
+    inspiration: "Marvel"
+    vie: 24
+    kit: [SHIELD, IRON_SWORD]
+    competence_1: {type: PROJECTILE, nom: "Lancer de bouclier", degats: 7, rebonds: 2, cooldown: 9}
+    competence_2: {type: SHIELD, nom: "Garde absolue", absorption: 10, duree: 6, cooldown: 30}
+
+  archer_elfe:
+    nom: "Archer Elfe"
+    inspiration: "Seigneur des Anneaux / Zelda"
+    vie: 18
+    kit: [BOW, "ARROW:32", STONE_SWORD]
+    competence_1: {type: MULTISHOT, nom: "Pluie de flèches", fleches: 5, cooldown: 10}
+    competence_2: {type: BUFF, nom: "Agilité sylvestre", effets: ["SPEED:2", "JUMP:1"], duree: 6, cooldown: 25}
+
+  mage_noir:
+    nom: "Mage Noir"
+    inspiration: "Harry Potter"
+    vie: 18
+    kit: [STICK, "GOLDEN_APPLE:1"]
+    competence_1: {type: LIGHTNING, nom: "Foudre sombre", degats: 9, cooldown: 12}
+    competence_2: {type: TELEPORT, nom: "Transplanage", portee: 10, cooldown: 15}
+
+  chasseur_demons:
+    nom: "Chasseur de Démons"
+    inspiration: "Demon Slayer"
+    vie: 22
+    kit: [IRON_SWORD]
+    competence_1: {type: DASH, nom: "Lame tranchante", degats: 6, cooldown: 7}
+    competence_2: {type: FIRE_WAVE, nom: "Souffle du soleil", degats: 7, rayon: 5, cooldown: 18}
+
+  jedi:
+    nom: "Chevalier de la Force"
+    inspiration: "Star Wars"
+    vie: 22
+    kit: [DIAMOND_SWORD]
+    competence_1: {type: PUSH, nom: "Poussée de Force", force: 2.5, rayon: 6, cooldown: 10}
+    competence_2: {type: LEAP, nom: "Saut de Force", hauteur: 1.8, cooldown: 12}
+
+  assassin:
+    nom: "Assassin"
+    inspiration: "Assassin's Creed"
+    vie: 16
+    kit: [IRON_SWORD, "ARROW:8"]
+    competence_1: {type: INVISIBILITY, nom: "Disparition", duree: 5, cooldown: 25}
+    competence_2: {type: DASH, nom: "Coup dans le dos", degats: 10, bonus_dos: true, cooldown: 14}
+
+  creeper_hero:
+    nom: "Héros Creeper"
+    inspiration: "Minecraft"
+    vie: 20
+    kit: [STONE_SWORD, "TNT:2"]
+    competence_1: {type: AOE_BLAST, nom: "Explosion", degats: 8, rayon: 4, cooldown: 15, casse_blocs: false}
+    competence_2: {type: PUSH, nom: "Onde de choc", force: 2.0, rayon: 5, cooldown: 10}
+
+  sorcier_glace:
+    nom: "Sorcier de Glace"
+    inspiration: "La Reine des Neiges"
+    vie: 20
+    kit: [STICK, "SNOWBALL:16"]
+    competence_1: {type: FREEZE, nom: "Gel instantané", duree: 3, portee: 10, cooldown: 14}
+    competence_2: {type: SLOW_FIELD, nom: "Blizzard", rayon: 6, duree: 6, cooldown: 28}
+
+  paladin_lumiere:
+    nom: "Paladin de Lumière"
+    inspiration: "World of Warcraft"
+    vie: 26
+    kit: [IRON_SWORD, SHIELD]
+    competence_1: {type: HEAL, nom: "Lumière sacrée", soin: 8, cooldown: 20}
+    competence_2: {type: SHIELD, nom: "Bénédiction", absorption: 8, duree: 5, cooldown: 25}
+
+  necromancien:
+    nom: "Nécromancien"
+    inspiration: "Diablo"
+    vie: 18
+    kit: ["BONE:1", STONE_SWORD]
+    competence_1: {type: POISON_CLOUD, nom: "Nuage de peste", rayon: 4, duree: 5, cooldown: 16}
+    competence_2: {type: LIFESTEAL, nom: "Drain de vie", degats: 6, soin: 6, portee: 8, cooldown: 12}
+
+  dresseur:
+    nom: "Dresseur"
+    inspiration: "Pokémon"
+    vie: 20
+    kit: [STONE_SWORD, "BONE:3"]
+    competence_1: {type: SUMMON, nom: "Appel du loup", entite: WOLF, nombre: 2, duree: 15, cooldown: 30}
+    competence_2: {type: FIRE_WAVE, nom: "Lance-flammes", degats: 6, rayon: 4, cooldown: 14}
+
+  sprinteur:
+    nom: "Sprinteur"
+    inspiration: "Flash"
+    vie: 18
+    kit: [IRON_SWORD]
+    competence_1: {type: BUFF, nom: "Force de vitesse", effets: ["SPEED:3"], duree: 6, cooldown: 20}
+    competence_2: {type: DASH, nom: "Éclair", degats: 5, cooldown: 5}
+
+  titan:
+    nom: "Titan"
+    inspiration: "L'Attaque des Titans"
+    vie: 30
+    kit: [IRON_AXE]
+    competence_1: {type: AOE_BLAST, nom: "Piétinement", degats: 7, rayon: 5, cooldown: 14, casse_blocs: false}
+    competence_2: {type: BUFF, nom: "Régénération titanesque", effets: ["REGENERATION:2", "STRENGTH:1"], duree: 8, cooldown: 40}
+
+  samourai:
+    nom: "Samouraï"
+    inspiration: "Ghost of Tsushima"
+    vie: 22
+    kit: [DIAMOND_SWORD]
+    competence_1: {type: COUNTER, nom: "Parade", fenetre: 1.5, degats_renvoyes: 10, cooldown: 12}
+    competence_2: {type: DASH, nom: "Frappe éclair", degats: 6, cooldown: 8}
+
+  ingenieur:
+    nom: "Ingénieur"
+    inspiration: "Overwatch / Fortnite"
+    vie: 20
+    kit: [IRON_SWORD, "COBWEB:4", "REDSTONE:4"]
+    competence_1: {type: TRAP, nom: "Mine piège", degats: 8, duree: 30, cooldown: 15}
+    competence_2: {type: SHIELD, nom: "Mur de protection", absorption: 8, duree: 8, cooldown: 28}
+
+  dragon_mage:
+    nom: "Sang-de-Dragon"
+    inspiration: "Skyrim"
+    vie: 24
+    kit: [IRON_SWORD]
+    competence_1: {type: FIRE_WAVE, nom: "Cri de feu", degats: 9, rayon: 6, cooldown: 16}
+    competence_2: {type: FLIGHT_BURST, nom: "Envol", duree: 3, cooldown: 30}
+
+  clown_chaos:
+    nom: "Clown du Chaos"
+    inspiration: "Joker"
+    vie: 20
+    kit: [IRON_SWORD, "TNT:1"]
+    competence_1: {type: RANDOM_EFFECT, nom: "Surprise !", effets_possibles: [HEAL, SPEED, STRENGTH, WEAKNESS_ENNEMIS, EXPLOSION], cooldown: 18}
+    competence_2: {type: TRAP, nom: "Boîte à surprise", degats: 6, duree: 25, cooldown: 14}

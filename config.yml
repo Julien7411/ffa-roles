@@ -1,0 +1,6 @@
+# Le spawn se définit en jeu avec /ffa setspawn
+spawn-protection-seconds: 4
+kill-heal-hearts: 3
+killstreak-announce-every: 5
+natural-mob-spawn: false
+gamemode: SURVIVAL

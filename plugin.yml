@@ -1,0 +1,23 @@
+name: FFARoles
+version: '1.0.0'
+main: fr.ffaroles.FFARoles
+api-version: '1.21'
+description: Serveur FFA avec rôles, compétences et statistiques
+commands:
+  role:
+    description: Choisir son rôle
+    usage: /role [id]
+  stats:
+    description: Voir ses statistiques
+    usage: /stats [joueur]
+  top:
+    description: Classement des kills
+    usage: /top
+  ffa:
+    description: Administration du FFA
+    usage: /ffa <setspawn|reload>
+    permission: ffa.admin
+permissions:
+  ffa.admin:
+    description: Administration du FFA
+    default: op
